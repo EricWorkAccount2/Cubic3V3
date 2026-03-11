@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>assignment-2</title>
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+
+<body>
+  <div class="questions">
+    <form id="quad-form">
+      <h1>Cubic Equation Solver</h1>
+      <label for="a">Ax³ Value: <input type="number" id="a" name="a" required /></label>
+      <label for="b">Bx² value: <input type="number" id="b" name="b" required /></label>
+      <label for="c">Cx value: <input type="number" id="c" name="c" required /></label>
+      <label for="d">D value: <input type="number" id="d" name="d" required /></label>
+      <input type="submit" value="Calculate" />
+    </form>
+    </div>
+
+  <div class="container">
+    <h1>Results</h1>
+
+    <div class="resultBox">
+      <table class="resultsTable">
+        <tr>
+          <th>p</th>
+          <td id="p">0</td>
+        </tr>
+        <tr>
+          <th>q</th>
+          <td id="q">0</td>
+        </tr>
+        <tr>
+          <th>Discriminant</th>
+          <td id="discriminant">0</td>
+        </tr>
+        <tr class="tableHeader">
+          <th>Value</th>
+          <th>x</th>
+          <th>y</th>
+        </tr>
+        <tr>
+          <th>Root 1</th>
+          <td id="root1">0</td>
+          <td>0</td>
+        </tr>
+        <tr>
+          <th>Root 2</th>
+          <td id="root2">0</td>
+          <td>0</td>
+        </tr>
+        <tr>
+          <th>Root 3</th>
+          <td id="root3">0</td>
+          <td>0</td>
+        </tr>
+      </table>
+    </div>
+  </div>
+    <div class="graph">
+      <canvas id="graph" width="600" height="600"></canvas>
+    </div>
+  </div>
+    </div>
+  </div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+
+</html>
